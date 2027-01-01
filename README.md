@@ -1,7 +1,14 @@
 # Hi, I'm Kevin Ma 👋
 
-Computer Science undergraduate (Class of 2027) based in Jiangsu, China,
-interested in embedded systems and practical software tools.
+Computer Science undergraduate (Class of 2027) at Zhongbei College,
+Nanjing Normal University, based in Jiangsu, China. Interested in
+embedded systems, cloud infrastructure, and practical software tools.
+
+## Experience
+
+- **Government cloud operations — Baoxin Data (Baoshan, Shanghai)**
+  Worked on an enterprise government-cloud project, operating
+  VMware-based virtualization infrastructure and supporting equipment.
 
 ![ESP32](https://img.shields.io/badge/ESP32-embedded-blue)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-learning-lightgrey)
