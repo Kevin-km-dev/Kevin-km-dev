@@ -1,9 +1,12 @@
 # Hi, I'm Kevin Ma 👋
 
-Computer Science undergraduate (Class of 2027) based in Jiangsu, China.
+Computer Science undergraduate (Class of 2027) based in Jiangsu, China,
+interested in embedded systems and practical software tools.
 
-I'm interested in embedded systems, practical software tools, and building
-small projects that solve everyday problems.
+![ESP32](https://img.shields.io/badge/ESP32-embedded-blue)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-learning-lightgrey)
+![Python](https://img.shields.io/badge/Python-automation-yellow)
+![HTML/CSS/JS](https://img.shields.io/badge/HTML%2FCSS%2FJS-web-orange)
 
 ## Currently learning
 
@@ -14,14 +17,13 @@ small projects that solve everyday problems.
 
 ## Featured projects
 
-- **esp32-environment-monitor** — ESP32 sensor-reading practice project with
-  serial output and wiring notes.
-- **python-study-planner** — A small Python CLI for tracking study tasks,
-  stored locally as JSON.
-- **portfolio-site** — A lightweight personal portfolio page built with
-  plain HTML, CSS, and JavaScript.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [esp32-environment-monitor](https://github.com/Kevin-km-dev/esp32-environment-monitor) | Sensor-reading practice with voltage conversion, threshold status, serial output, and wiring notes | ESP32, Arduino C++ |
+| [python-study-planner](https://github.com/Kevin-km-dev/python-study-planner) | CLI for tracking study tasks, stored locally as JSON, with unit tests | Python (stdlib only) |
+| [portfolio-site](https://github.com/Kevin-km-dev/portfolio-site) | Lightweight personal portfolio page with a dark-mode toggle | HTML, CSS, JavaScript |
 
 ## Goals
 
-I'm building a portfolio of small, working projects while preparing for
+Building a portfolio of small, working projects while preparing for
 internships and future software / embedded development roles.
