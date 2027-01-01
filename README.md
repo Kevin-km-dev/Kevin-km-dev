@@ -7,7 +7,7 @@ embedded systems, cloud infrastructure, and practical software tools.
 ## Experience
 
 - **Government cloud operations — Baoxin Data (Baoshan, Shanghai)**
-  Worked on an enterprise government-cloud project, operating
+  Worked on the Baozhiyun (宝之云) enterprise government-cloud project, operating
   VMware-based virtualization infrastructure and supporting equipment.
 
 ![ESP32](https://img.shields.io/badge/ESP32-embedded-blue)
